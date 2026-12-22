@@ -1,0 +1,74 @@
+[
+  {
+    "data": "2026-10-07",
+    "tipo": "concorso",
+    "titolo": "Visione delle foto per l'ultima tappa dell'Intercircoli",
+    "locandina": ""
+  },
+  {
+    "data": "2026-10-09",
+    "tipo": "concorso",
+    "titolo": "Giuria Intercircoli",
+    "locandina": ""
+  },
+  {
+    "data": "2026-10-16",
+    "tipo": "ospite",
+    "titolo": "Serata con il fotografo Ambrogio Cosma Maranti",
+    "locandina": "/locandine/2026-10-16-cosma-maranti.pdf"
+  },
+  {
+    "data": "2026-10-23",
+    "tipo": "club",
+    "titolo": "Serata del club",
+    "locandina": ""
+  },
+  {
+    "data": "2026-10-30",
+    "tipo": "club",
+    "titolo": "Serata del club",
+    "locandina": ""
+  },
+  {
+    "data": "2026-11-06",
+    "tipo": "concorso",
+    "titolo": "Intercircoli – serata conclusiva del concorso con visione delle foto",
+    "locandina": ""
+  },
+  {
+    "data": "2026-11-13",
+    "tipo": "corso",
+    "titolo": "Corso di fotografia · 1ª lezione: le basi",
+    "locandina": ""
+  },
+  {
+    "data": "2026-11-20",
+    "tipo": "corso",
+    "titolo": "Corso di fotografia · 2ª lezione: attrezzatura ed editing",
+    "locandina": ""
+  },
+  {
+    "data": "2026-11-27",
+    "tipo": "ospite",
+    "titolo": "Serata con il fotografo Francesco Vignati",
+    "locandina": "/locandine/2026-11-27-francesco-vignati.pdf"
+  },
+  {
+    "data": "2026-12-04",
+    "tipo": "corso",
+    "titolo": "Corso di fotografia · 3ª lezione: la composizione",
+    "locandina": ""
+  },
+  {
+    "data": "2026-12-11",
+    "tipo": "ospite",
+    "titolo": "Serata con il fotografo Marco Lessio",
+    "locandina": ""
+  },
+  {
+    "data": "2026-12-18",
+    "tipo": "corso",
+    "titolo": "Corso di fotografia · 4ª lezione: i generi",
+    "locandina": ""
+  }
+]
