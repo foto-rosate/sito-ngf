@@ -1,0 +1,153 @@
+# Configurazione di Pages CMS (https://app.pagescms.org)
+# Descrive cosa i soci possono modificare dal pannello, senza toccare il codice.
+
+media:
+  - name: foto
+    label: Foto della galleria
+    input: img/galleria
+    output: /img/galleria
+    categories: [image]
+  - name: locandine
+    label: Locandine delle serate
+    input: locandine
+    output: /locandine
+    extensions: [pdf, jpg, jpeg, png]
+  - name: news
+    label: Immagini e allegati delle news
+    input: news
+    output: /news
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: serate
+    label: Calendario serate
+    type: file
+    path: data/serate.json
+    format: json
+    list: true
+    fields:
+      - name: data
+        label: Data della serata
+        type: date
+        required: true
+      - name: tipo
+        label: Tipo di serata
+        type: select
+        required: true
+        default: club
+        options:
+          values:
+            - { value: ospite, label: "Ospite" }
+            - { value: club, label: "Serata del club" }
+            - { value: concorso, label: "Concorso" }
+            - { value: corso, label: "Corso" }
+            - { value: uscita, label: "Uscita fotografica" }
+            - { value: altro, label: "Altro" }
+      - name: titolo
+        label: Titolo
+        description: "Per esempio: **Serata con il fotografo Mario Rossi**"
+        type: string
+        required: true
+      - name: locandina
+        label: Locandina (facoltativa)
+        description: Carica il PDF o l'immagine della locandina. Sul sito comparirà il link «Vedi la locandina».
+        type: file
+        options:
+          media: locandine
+
+  - name: news
+    label: News
+    type: file
+    path: data/news.json
+    format: json
+    list: true
+    fields:
+      - name: data
+        label: Data
+        type: date
+        required: true
+      - name: etichetta
+        label: Etichetta
+        description: "Una parola, per esempio: Concorsi, Corso, Serate, Mostre"
+        type: string
+      - name: titolo
+        label: Titolo
+        type: string
+        required: true
+      - name: testo
+        label: Testo
+        description: Lascia una riga vuota tra un paragrafo e l'altro. Puoi usare il grassetto e i link.
+        type: rich-text
+      - name: immagine
+        label: Immagine (facoltativa)
+        type: image
+        options:
+          media: news
+      - name: descrizione_immagine
+        label: Descrizione dell'immagine
+        description: Una frase che descrive l'immagine (serve a chi non vede).
+        type: string
+      - name: dettagli
+        label: Riquadro informazioni (facoltativo)
+        description: "Righe brevi come Date, Sede, Quota, Posti."
+        type: object
+        list: true
+        fields:
+          - { name: voce, label: Voce, type: string }
+          - { name: valore, label: Valore, type: string }
+      - name: allegati
+        label: Allegati da scaricare (facoltativi)
+        type: object
+        list: true
+        fields:
+          - { name: nome, label: Nome del pulsante, type: string }
+          - { name: file, label: File, type: file, options: { media: news } }
+
+  - name: galleria
+    label: Galleria fotografica
+    type: file
+    path: data/galleria.json
+    format: json
+    list: true
+    fields:
+      - name: foto
+        label: Foto
+        description: JPG, meglio se esportata a 2000 pixel sul lato lungo.
+        type: image
+        required: true
+        options:
+          media: foto
+      - name: autore
+        label: Autore
+        description: Scrivi nome e cognome sempre allo stesso modo, così il filtro per autore funziona.
+        type: string
+        required: true
+      - name: titolo
+        label: Titolo (facoltativo)
+        type: string
+
+  - name: avviso
+    label: Fascia «Corso» in evidenza
+    type: file
+    path: data/avviso.json
+    format: json
+    fields:
+      - name: mostra
+        label: Mostra la fascia sul sito
+        type: boolean
+      - name: titolo
+        label: Titolo
+        type: string
+      - name: testo
+        label: Testo
+        type: string
+      - name: pulsante
+        label: Scritta del pulsante
+        type: string
+      - name: link
+        label: Pagina a cui porta il pulsante
+        description: "Per esempio: corso.html"
+        type: string

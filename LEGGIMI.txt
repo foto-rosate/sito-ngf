@@ -1,0 +1,35 @@
+SITO NGF – NUOVO GRUPPO FOTOGRAFICO (versione modificabile con Pages CMS)
+=========================================================================
+
+COSA È CAMBIATO
+I contenuti che cambiano spesso non sono più scritti dentro le pagine,
+ma in quattro file nella cartella "data":
+  data/serate.json    -> pagina Calendario (mostra le serate dal mese in corso in avanti)
+  data/news.json      -> pagina News (le più recenti in alto, da sole)
+  data/galleria.json  -> pagina Galleria
+  data/avviso.json    -> fascia gialla «Corso» su Home, Chi siamo, Autori, Calendario
+Il file ".pages.yml" dice a Pages CMS quali campi mostrare ai soci.
+Online le foto della galleria vengono ridimensionate da Netlify in automatico.
+
+Nota: aprendo index.html con doppio clic dal Mac, calendario, news e galleria
+restano vuoti. È normale: funzionano solo sul sito online.
+
+MESSA IN OPERA (una volta sola)
+1. GitHub: account con info@ngf-rosate.it, nuovo repository "sito-ngf",
+   carica il CONTENUTO di questa cartella (anche il file nascosto .pages.yml).
+2. Netlify: nel sito esistente, Site configuration > Build & deploy >
+   Link repository > GitHub > sito-ngf. Nessun comando di build, cartella "/".
+   Controlla che Forms > Form detection sia attivo (iscrizioni al corso).
+3. Pages CMS: entra su https://app.pagescms.org con GitHub, scegli sito-ngf.
+   Per i soci: Settings > Collaborators > invita la loro email.
+
+COME AGGIORNA IL SITO UN SOCIO
+Entra su app.pagescms.org, sceglie «Calendario serate», «News», «Galleria
+fotografica» o «Fascia Corso», modifica e preme Save. Dopo circa un minuto
+la modifica è online.
+
+ACCOUNT DEL CLUB (le password NON vanno scritte qui)
+- Dominio ngf-rosate.it: Aruba, area clienti, utente 20209957@aruba.it,
+  intestato a Nuovo Gruppo Fotografico, via Primo Maggio 2, Rosate.
+- Webmail Aruba: postmaster@ngf-rosate.it (casella info@ngf-rosate.it)
+- GitHub, Netlify, Pages CMS: account con info@ngf-rosate.it
