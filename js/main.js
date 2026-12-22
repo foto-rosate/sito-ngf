@@ -10,12 +10,10 @@
   if (!box) return;
 
   // Le foto sono elencate in data/galleria.json (si modificano da Pages CMS).
-  // Online le miniature e le foto ingrandite vengono ridimensionate da Netlify,
-  // così anche una foto grande caricata dai soci si apre in fretta.
-  var online = /^https?:$/.test(location.protocol);
+  // Nella griglia si usa la miniatura in img/thumb se esiste; altrimenti la foto intera.
   function src(p, w) {
-    p = '/' + String(p || '').replace(/^\//, '');
-    return online ? '/.netlify/images?url=' + encodeURIComponent(p) + '&w=' + w : p.slice(1);
+    p = String(p || '').replace(/^\//, '');
+    return w < 1000 ? p.replace('img/galleria/', 'img/thumb/') : p;
   }
 
   var lb = document.querySelector('.lb'), lista = [], idx = 0, dati = [];
