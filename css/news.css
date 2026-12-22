@@ -1,0 +1,22 @@
+/* Sezione NEWS: elenco di notizie con allegati.
+   Per aggiungere una notizia basta copiare un blocco <article class="news"> in news.html. */
+.news-lista{margin-top:40px}
+.news{padding:36px 0;border-top:1px solid rgba(128,128,128,.35)}
+.news:first-child{border-top:0;padding-top:0}
+.news-data{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 10px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.news-tag{padding:2px 10px;border:1px solid currentColor;border-radius:999px;font-size:12px;letter-spacing:.1em}
+.news h2{margin:0 0 14px;font-size:clamp(28px,4vw,42px);line-height:1.1}
+.news p{max-width:720px}
+.news-info{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:6px;max-width:720px}
+.news-info li{display:flex;gap:12px}
+.news-info b{min-width:92px}
+.news-allegati{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.news-allegati .etichetta{width:100%;margin:0;font-size:13px;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
+.news-allegati a{display:inline-flex;gap:8px;align-items:center}
+.news-allegati small{opacity:.7}
+.news-vuoto{margin-top:40px;opacity:.75}
+@media (max-width:600px){.news-info li{flex-direction:column;gap:0}}
+/* Pulsante «+ Nuova news»: compare solo aprendo il sito dal Mac (file://), mai online */
+.admin-news{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:22px 0 0}
+.admin-news[hidden]{display:none}
+.admin-news small{color:var(--tenue);font-size:15px}

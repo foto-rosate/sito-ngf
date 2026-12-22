@@ -1,0 +1,6 @@
+/* Patrocinio del Comune di Rosate: discreto, in fondo al piè di pagina.
+   Per cambiare le dimensioni basta modificare i valori qui sotto. */
+.site-footer .patrocinio{opacity:.7;margin-top:14px !important;gap:8px !important}
+.site-footer .patrocinio img{height:26px !important;width:auto !important;max-width:none}
+.site-footer .patrocinio small{font-size:8px !important;letter-spacing:.08em}
+.site-footer .patrocinio b{font-size:12px !important}
