@@ -2,14 +2,12 @@
   {
     "data": "2026-10-07",
     "tipo": "concorso",
-    "titolo": "Visione delle foto per l'ultima tappa dell'Intercircoli",
-    "locandina": ""
+    "titolo": "Visione delle foto per l'ultima tappa dell'Intercircoli"
   },
   {
     "data": "2026-10-09",
     "tipo": "concorso",
-    "titolo": "Giuria Intercircoli",
-    "locandina": ""
+    "titolo": "Giuria Intercircoli"
   },
   {
     "data": "2026-10-16",
@@ -20,32 +18,27 @@
   {
     "data": "2026-10-23",
     "tipo": "club",
-    "titolo": "Serata del club",
-    "locandina": ""
+    "titolo": "Serata del club"
   },
   {
     "data": "2026-10-30",
     "tipo": "club",
-    "titolo": "Serata del club",
-    "locandina": ""
+    "titolo": "Serata del club"
   },
   {
     "data": "2026-11-06",
     "tipo": "concorso",
-    "titolo": "Intercircoli – serata conclusiva del concorso con visione delle foto",
-    "locandina": ""
+    "titolo": "Intercircoli – serata conclusiva del concorso con visione delle foto"
   },
   {
     "data": "2026-11-13",
     "tipo": "corso",
-    "titolo": "Corso di fotografia · 1ª lezione: le basi",
-    "locandina": ""
+    "titolo": "Corso di fotografia · 1ª lezione: le basi"
   },
   {
     "data": "2026-11-20",
     "tipo": "corso",
-    "titolo": "Corso di fotografia · 2ª lezione: attrezzatura ed editing",
-    "locandina": ""
+    "titolo": "Corso di fotografia · 2ª lezione: attrezzatura ed editing"
   },
   {
     "data": "2026-11-27",
@@ -56,19 +49,21 @@
   {
     "data": "2026-12-04",
     "tipo": "corso",
-    "titolo": "Corso di fotografia · 3ª lezione: la composizione",
-    "locandina": ""
+    "titolo": "Corso di fotografia · 3ª lezione: la composizione"
   },
   {
     "data": "2026-12-11",
     "tipo": "ospite",
-    "titolo": "Serata con il fotografo Marco Lessio",
-    "locandina": ""
+    "titolo": "Serata con il fotografo Marco Lessio"
   },
   {
     "data": "2026-12-18",
     "tipo": "corso",
-    "titolo": "Corso di fotografia · 4ª lezione: i generi",
-    "locandina": ""
+    "titolo": "Corso di fotografia · 4ª lezione: i generi"
+  },
+  {
+    "data": "2026-12-22",
+    "tipo": "club",
+    "titolo": "PROVA – serata di test (da cancellare)"
   }
 ]
